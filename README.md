@@ -1,31 +1,32 @@
-# Portafolio
+# Alexander Gaslac · Portafolio
 
-Portafolio personal desarrollado con Angular 19. Presenta mi perfil, proyectos, logros y datos de contacto en una sola página.
+Hola, soy Alexander, desarrollador de software de Tarapoto, Perú. Este es el código de mi portafolio personal, donde muestro mi experiencia, mis proyectos y cómo contactarme.
 
-## Secciones
+🌐 **Sitio en vivo:** [alexander-gaslac.vercel.app](https://alexander-gaslac.vercel.app/)
+📄 **CV:** [Ver en Google Drive](https://drive.google.com/drive/folders/10pOMq1qYH16mkswSCuZYbu1TxsD5EYC0?hl=es)
 
-- **Home**: presentación y acceso a mi CV.
-- **About**: sobre mí y mis tecnologías.
-- **Projects**: proyectos destacados con imágenes.
-- **Achievements**: logros y reconocimientos.
-- **References**: referencias.
-- **Contact**: formulario y datos de contacto.
+## Sobre mí
 
-Incluye además navbar, footer y un carrusel de imágenes reutilizable en `src/app/shared/components`.
+Tengo un año de experiencia en prácticas desarrollando sistemas web, integrando servicios y brindando soporte a usuarios. Me interesa el desarrollo full stack y la inteligencia artificial.
+
+**Experiencia**
+- **OTI UNSM:** sistema de inventario de activos en producción, sistema de encuestas a egresados e integración de servicios de la PIDE.
+- **Selva Food (JJ Ingenieros):** notificaciones en tiempo real con Firebase, despliegue en Azure y entornos con Docker.
+- **Infr@Tech:** migración de equipos a Windows 11 Pro y soporte técnico.
+
+**Proyectos destacados**
+- **AlquilaFácil Perú:** plataforma SaaS para alquileres, con Spring Boot y JWT.
+- **BIOHEART:** detección de arritmias con Deep Learning y ECG.
+- **PLANIA:** identificación de plantas por imágenes con ResNet50.
+- **Sistema de Minimarket y Sistema Hotelero:** proyectos universitarios que lideré con un equipo de cinco desarrolladores.
 
 ## Tecnologías
 
-- Angular 19
-- TypeScript
-- HTML y CSS
-- RxJS
+Java, Spring Boot, C# / .NET, Angular, TypeScript, Python, TensorFlow, Flutter, MySQL, SQL Server, Docker, Azure y Google Cloud.
 
-## Requisitos
+**Este portafolio** está hecho con Angular 19, TypeScript, HTML y CSS, y desplegado en Vercel.
 
-- Node.js 18 o superior
-- npm
-
-## Instalación y uso
+## Ejecutarlo en local
 
 ```bash
 git clone <url-del-repositorio>
@@ -34,29 +35,22 @@ npm install
 npm start
 ```
 
-La app queda disponible en `http://localhost:4200/` y se recarga automáticamente al guardar cambios.
+Se abre en `http://localhost:4200/`.
 
-## Scripts
-
-| Comando         | Descripción                                   |
-| --------------- | --------------------------------------------- |
-| `npm start`     | Servidor de desarrollo                        |
-| `npm run build` | Compila para producción en `dist/`            |
-| `npm run watch` | Compila en modo desarrollo y observa cambios  |
-| `npm test`      | Ejecuta las pruebas unitarias con Karma       |
+| Comando         | Descripción                        |
+| --------------- | ---------------------------------- |
+| `npm start`     | Servidor de desarrollo             |
+| `npm run build` | Compila para producción en `dist/` |
+| `npm test`      | Pruebas unitarias con Karma        |
 
 ## Estructura
 
 ```
-src/
-├── app/
-│   └── shared/
-│       ├── components/   # navbar, footer, image-carousel
-│       └── features/     # home, about, projects, achievements, references, contact
-├── assets/               # imágenes e iconos
-└── styles.css            # estilos globales
+src/app/shared/
+├── components/   # navbar, footer, image-carousel
+└── features/     # home, about, achievements, projects, references, contact
 ```
 
-## CV
+## Contacto
 
-Los botones de CV enlazan a mi carpeta de [Google Drive](https://drive.google.com/drive/folders/10pOMq1qYH16mkswSCuZYbu1TxsD5EYC0?hl=es).
+Puedes escribirme desde la sección de contacto del [portafolio](https://alexander-gaslac.vercel.app/).
