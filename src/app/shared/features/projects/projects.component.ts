@@ -35,12 +35,16 @@ export class ProjectsComponent {
     'assets/inventario2.png'
   ];
   alquilaFacilImages: string[] = [
-    'assets/alquillafacil.jpeg'
+    'assets/alquila facil-portada.png',
+    'assets/alquila-facil2.png',
+    'assets/alquila-facil3.png',
+    'assets/alquila-facil4.png',
+    'assets/alquila-facil5.png'
   ];
   minimarketImages: string[] = [
-    'assets/login_minimarket.jpeg'
+    'assets/login-minimarket.jpeg',
+    'assets/minimarket2.jpeg'
   ];
-  hotelImages: string[] = [];
 
   setProjectFilter(filter: string): void {
     this.activeProjectFilter = filter;

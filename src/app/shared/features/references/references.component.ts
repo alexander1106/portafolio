@@ -25,6 +25,8 @@ interface ProfessionalReference {
   name: string;
   role: string;
   company: string;
+  phone: string;
+  phoneLink: string;
 }
 
 @Component({
@@ -93,17 +95,23 @@ export class ReferencesComponent {
     {
       name: 'Jose Martín Barrutia Trinidad',
       role: 'CEO',
-      company: 'JJ Ingenieros (Selva Food)'
+      company: 'JJ Ingenieros',
+      phone: '951 728 332',
+      phoneLink: 'tel:951728332'
     },
     {
       name: 'Nataly Huamán Macedo',
       role: 'Jefa de Departamento',
-      company: 'OTI - UNSM'
+      company: 'OTI - UNSM',
+      phone: '957 298 019',
+      phoneLink: 'tel:957298019'
     },
     {
       name: 'Jorge Luis Chávez Vásquez',
       role: 'Jefe inmediato',
-      company: 'OTI - UNSM'
+      company: 'OTI - UNSM',
+      phone: '914 276 839',
+      phoneLink: 'tel:914276839'
     }
   ];
 

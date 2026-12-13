@@ -52,7 +52,7 @@
 
 .achievements-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
 
@@ -102,6 +102,11 @@
   font-family: "Consolas", "Courier New", monospace;
   font-size: 0.68rem;
   font-weight: 700;
+}
+
+.achievement-card > .achievement-rank {
+  width: fit-content;
+  margin-bottom: 0.65rem;
 }
 
 .achievement-card > app-image-carousel {

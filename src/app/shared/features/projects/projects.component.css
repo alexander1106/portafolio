@@ -84,8 +84,8 @@
 
 .timeline-icon {
   display: grid;
-  width: 42px;
-  height: 42px;
+  width: 56px;
+  height: 56px;
   flex: 0 0 auto;
   place-items: center;
   overflow: hidden;
@@ -95,8 +95,8 @@
 }
 
 .timeline-icon img {
-  width: 72%;
-  height: 72%;
+  width: 88%;
+  height: 88%;
   object-fit: contain;
 }
 
@@ -306,10 +306,8 @@
 }
 
 .project-content li {
-  overflow: hidden;
   font-size: 0.69rem;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  line-height: 1.6;
 }
 
 .project-content .tech-tags {

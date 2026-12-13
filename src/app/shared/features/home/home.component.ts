@@ -33,7 +33,7 @@ export const softwareEngineer = {
   education: {
     faculty: "Ingeniería de Sistemas e Informática",
     university: "Universidad Nacional de San Martín",
-    cycle: "X Ciclo",
+    status: "Egresado",
     honors: ["Décimo Superior", "Beca Permanencia - PRONABEC"]
   },
   coreStack: {

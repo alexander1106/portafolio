@@ -30,6 +30,15 @@ export class AchievementsComponent {
     'assets/certificado de Tercer lugar FERIA-FISI.jpg'
   ];
 
+  planiaImages: string[] = [
+    'assets/plania.jpeg'
+  ];
+
+  hackTheAndesImages: string[] = [
+    'assets/hack the andes.jpeg',
+    'assets/hack the andes2.jpeg'
+  ];
+
   pronabecImages: string[] = [
     'assets/Constancia de voluntariado PRONABEC.jpg'
   ];
